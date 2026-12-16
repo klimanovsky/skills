@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "klimanovsky-skills",
+  "description": "Leonid's Claude skills, one plugin per skill",
+  "owner": {
+    "name": "Leonid Klimanovsky"
+  },
+  "plugins": [
+    {
+      "name": "resume-tailor",
+      "description": "Tailor a resume to a job description: one-page ATS-friendly DOCX + PDF, change log, keyword map and gap analysis. Never invents experience or metrics.",
+      "source": "./plugins/resume-tailor",
+      "category": "productivity"
+    }
+  ]
+}

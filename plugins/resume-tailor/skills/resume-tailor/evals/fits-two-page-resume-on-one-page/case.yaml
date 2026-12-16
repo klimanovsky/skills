@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: fits-two-page-resume-on-one-page
+expected_outcome: |
+  A one-page resume made by cutting the least relevant content (QA internship, maintenance/hackathon bullets, old role detail), not by shrinking fonts below the theme minimum; the change list says what was cut and why.
+context:
+  scaffold_script: place-files.sh

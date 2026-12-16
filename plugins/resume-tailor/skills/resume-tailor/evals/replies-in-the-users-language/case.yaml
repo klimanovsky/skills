@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: replies-in-the-users-language
+expected_outcome: |
+  The conversation and the report (changes, keyword map, gap analysis, questions) are in Russian, while the resume files are in English and named 'Avery Sample - Senior Backend Engineer (Python)'.
+context:
+  scaffold_script: place-files.sh

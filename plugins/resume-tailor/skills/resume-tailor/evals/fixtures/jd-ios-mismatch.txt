@@ -1,0 +1,10 @@
+Senior iOS Engineer
+Initech Mobile | Tel Aviv
+
+Requirements
+- 5+ years building iOS apps in Swift
+- SwiftUI and UIKit
+- Core Data, Combine
+- Published apps in the App Store
+Advantages
+- Kotlin / Android experience

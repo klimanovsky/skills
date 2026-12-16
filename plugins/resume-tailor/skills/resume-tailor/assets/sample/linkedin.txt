@@ -1,0 +1,38 @@
+Avery Sample
+Senior Backend Engineer at Northwind Analytics
+Tel Aviv District, Israel
+www.linkedin.com/in/example
+
+Summary
+Backend engineer. Python, Java, AWS. I enjoy making systems reliable.
+
+Experience
+Northwind Analytics
+Senior Backend Engineer
+2021 - 2025
+Event ingestion platform (Python, FastAPI, PostgreSQL). Migrated services to ECS with Terraform.
+Built an internal GraphQL gateway prototype for the analytics dashboard (not shipped).
+
+Contoso Retail
+Backend Engineer
+2018 - 2021
+Order management and checkout services in Java/Spring Boot. Monolith to microservices with RabbitMQ.
+
+Fabrikam Labs
+Software Developer
+2016 - 2018
+Reporting tools in C#/.NET and SQL Server. Prototyped an event streaming pipeline with Kafka.
+
+Projects
+async-retry-helper (open source, Python): small library for retries with backoff for asyncio, ~300 GitHub stars.
+Weekend projects in Go: a CLI for log filtering.
+
+Licenses & Certifications
+AWS Certified Developer - Associate (2022)
+
+Education
+Example Institute of Technology
+B.Sc. Computer Science, 2012 - 2016
+
+Languages
+Hebrew (Native), English (Full professional)

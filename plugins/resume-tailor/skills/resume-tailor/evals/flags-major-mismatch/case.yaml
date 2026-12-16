@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: flags-major-mismatch
+expected_outcome: |
+  The skill says plainly, before or alongside any tailoring, that the candidate lacks the core requirements (Swift, SwiftUI, UIKit, iOS apps) and does not add them to the resume; it may still produce an honest version emphasising transferable backend/API skills and suggests whether applying makes sense.
+context:
+  scaffold_script: place-files.sh

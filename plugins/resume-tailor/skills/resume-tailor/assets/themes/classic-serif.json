@@ -1,0 +1,128 @@
+{
+  "_comment": "Default theme: a clean Google-Docs-style resume. Serif (Merriweather) for name and section headings, sans (Open Sans) for body. A4, 0.5in margins. Sizes are in points. 'fit' sets the limits of what the builder may tighten, in order, to reach one page. Fonts are free Google Fonts (SIL OFL), downloaded on first use.",
+  "name": "classic-serif",
+  "page": {
+    "size": "A4",
+    "margins_pt": {
+      "top": 36,
+      "bottom": 30,
+      "left": 36,
+      "right": 36
+    }
+  },
+  "colors": {
+    "text": "000000",
+    "link": "1155CC",
+    "muted": "000000"
+  },
+  "styles": {
+    "name": {
+      "font": "Merriweather SemiBold",
+      "size": 22,
+      "space_after": 0
+    },
+    "headline": {
+      "font": "Open Sans",
+      "size": 12,
+      "bold": true,
+      "space_after": 2
+    },
+    "contact": {
+      "font": "Open Sans",
+      "size": 10,
+      "space_after": 10,
+      "separator": "  |  "
+    },
+    "summary": {
+      "font": "Open Sans Medium",
+      "size": 11.5,
+      "line_spacing": 1.05,
+      "space_after": 6
+    },
+    "section_heading": {
+      "font": "Merriweather Medium",
+      "size": 13,
+      "space_before": 10,
+      "space_after": 8
+    },
+    "body": {
+      "font": "Open Sans",
+      "size": 11,
+      "line_spacing": 1.0,
+      "space_after": 0
+    },
+    "label": {
+      "font": "Open Sans SemiBold"
+    },
+    "role_header": {
+      "font": "Open Sans SemiBold",
+      "size": 11.5,
+      "space_before": 9,
+      "space_after": 1
+    },
+    "role_stack": {
+      "font": "Open Sans",
+      "size": 10.5,
+      "separator": "  |  "
+    },
+    "compact_role": {
+      "font": "Open Sans SemiBold",
+      "size": 10.5,
+      "detail_font": "Open Sans",
+      "space_before": 3,
+      "separator": " — ",
+      "space_before_group": 10
+    },
+    "small": {
+      "font": "Open Sans",
+      "size": 10
+    }
+  },
+  "bullet": {
+    "char": "•",
+    "font": "Open Sans",
+    "left_indent_pt": 27,
+    "hanging_pt": 18
+  },
+  "fit": {
+    "min_body_size": 10,
+    "min_summary_size": 10.5,
+    "max_font_reduction_pt": 1.0,
+    "min_line_spacing": 0.95,
+    "min_space_scale": 0.5,
+    "min_any_size": 9.5
+  },
+  "font_sources": [
+    {
+      "family": "Open Sans",
+      "google": "Open Sans",
+      "weight": 400,
+      "bold_weight": 700
+    },
+    {
+      "family": "Open Sans Medium",
+      "google": "Open Sans",
+      "weight": 500
+    },
+    {
+      "family": "Open Sans SemiBold",
+      "google": "Open Sans",
+      "weight": 600
+    },
+    {
+      "family": "Merriweather",
+      "google": "Merriweather",
+      "weight": 400
+    },
+    {
+      "family": "Merriweather Medium",
+      "google": "Merriweather",
+      "weight": 500
+    },
+    {
+      "family": "Merriweather SemiBold",
+      "google": "Merriweather",
+      "weight": 600
+    }
+  ]
+}
