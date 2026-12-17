@@ -46,7 +46,7 @@ browsers, mobile apps and plugins too.
 | `node scripts/dist/make-resume.mjs tailored.json --job-title "…" --outdir out --preview` | `resume.json` + theme → DOCX + PDF (+ PNG preview); auto-fits to one page within the theme's limits; sets names and titles |
 | `node scripts/dist/check-resume.mjs --pdf … --sources …` | The guardrail gate: page count, name/title match, ATS, provenance, keyword stuffing, PII, layout; prints a keyword map |
 | `node scripts/dist/set-pdf-metadata.mjs file.pdf` | Fix the Title of a PDF exported some other way (e.g. from Word) |
-| `node scripts/dist/install-fonts.mjs` | Install the theme's fonts so the DOCX looks right in Word (the PDF builder downloads them itself on first use) |
+| `node scripts/dist/install-fonts.mjs` | Install the theme's fonts so the DOCX looks right in Word (the default theme's fonts ship in `assets/fonts`; the PDF builder needs no install and no network) |
 
 The PDF is typeset directly in JavaScript, so LibreOffice isn't needed. `--engine libreoffice`
 converts the DOCX instead, if it is installed and you want the PDF to be a render of the DOCX.

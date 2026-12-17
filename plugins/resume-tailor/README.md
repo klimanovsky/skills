@@ -47,8 +47,9 @@ Releases) and upload it in Settings, in the Skills section.
 
 **Requirements:** Node.js 20+ wherever the agent runs code. That's it: the scripts are bundled
 into `scripts/dist/*.mjs` with all their dependencies, and the PDF is typeset in JavaScript,
-so no LibreOffice, Python or `npm install` is needed. Fonts (free Google Fonts) are downloaded
-on first use. To make the DOCX look right in Word, install them once:
+so no LibreOffice, Python or `npm install` is needed. The default theme's fonts (free Google
+Fonts) ship in `assets/fonts`, so the PDF builds with no network access, e.g. in the Claude app's
+sandbox. To make the DOCX look right in Word, install them once:
 
 ```bash
 node skills/resume-tailor/scripts/dist/install-fonts.mjs
@@ -87,6 +88,7 @@ skills/resume-tailor/
 │                            resume.json format, report template
 ├── assets/
 │   ├── themes/classic-serif.json   Merriweather + Open Sans, A4 (Google-Docs-style resume)
+│   ├── fonts/                      the theme's TTFs (SIL OFL), so no download is needed
 │   ├── markets.json                Israel / US / UK-EU / generic conventions
 │   ├── tech-terms.txt              lexicon for keyword maps and provenance (extend it!)
 │   └── sample/                     a SYNTHETIC candidate used in docs and evals
@@ -117,4 +119,5 @@ companies).
 
 ## License
 
-MIT for the code and docs. Fonts are downloaded on first use under the SIL Open Font License.
+MIT for the code and docs. The fonts in `skills/resume-tailor/assets/fonts` (Open Sans, Merriweather) are
+under the SIL Open Font License 1.1; see the `OFL-*.txt` files next to them.

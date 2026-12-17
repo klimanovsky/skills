@@ -1,5 +1,5 @@
 {
-  "_comment": "Default theme: a clean Google-Docs-style resume. Serif (Merriweather) for name and section headings, sans (Open Sans) for body. A4, 0.5in margins. Sizes are in points. 'fit' sets the limits of what the builder may tighten, in order, to reach one page. Fonts are free Google Fonts (SIL OFL), downloaded on first use.",
+  "_comment": "Default theme: a clean Google-Docs-style resume. Serif (Merriweather) for name and section headings, sans (Open Sans) for body. A4, 0.5in margins. Sizes are in points. 'fit' sets the limits of what the builder may tighten, in order, to reach one page. Fonts are free Google Fonts (SIL OFL), shipped in assets/fonts so no download is needed.",
   "name": "classic-serif",
   "page": {
     "size": "A4",

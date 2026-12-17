@@ -26,14 +26,32 @@ export function fontCacheDir(): string {
   return process.env.RESUME_TAILOR_FONT_DIR || join(homedir(), ".cache", "resume-tailor", "fonts");
 }
 
-/** Fonts from the local cache; downloads missing faces from Google Fonts once. */
+/** Fonts shipped with the skill (SIL OFL), so the default theme needs no network. */
+export function bundledFontDir(): string {
+  return join(skillRoot(), "assets", "fonts");
+}
+
+/** Where a face's file is, if it is already on disk: the skill's own fonts first, then the cache. */
+export function localFontFile(f: { family: string; bold: boolean }): string | undefined {
+  const name = faceFileName(f);
+  return [bundledFontDir(), fontCacheDir()].map((d) => join(d, name)).find((p) => existsSync(p));
+}
+
+/** Fonts from the skill's assets/fonts or the local cache; downloads missing faces from Google Fonts once. */
 export function nodeFontProvider(theme: Theme): FontProvider {
   const dir = fontCacheDir();
   const remote = googleFontProvider(theme);
   return async (family, bold) => {
+    const local = localFontFile({ family, bold });
+    if (local) return new Uint8Array(readFileSync(local));
     const file = join(dir, faceFileName({ family, bold }));
-    if (existsSync(file)) return new Uint8Array(readFileSync(file));
-    const bytes = await remote(family, bold);
+    let bytes: Uint8Array;
+    try {
+      bytes = await remote(family, bold);
+    } catch (e) {
+      throw new Error(`Font "${family}"${bold ? " bold" : ""} is not in ${bundledFontDir()} or ${dir}, and downloading it ` +
+        `from Google Fonts failed (${(e as Error).message}). Put ${faceFileName({ family, bold })} into one of those folders.`);
+    }
     mkdirSync(dir, { recursive: true });
     writeFileSync(file, bytes);
     return bytes;
@@ -45,7 +63,7 @@ export async function ensureFonts(theme: Theme): Promise<string[]> {
   const files: string[] = [];
   for (const f of themeFaces(theme)) {
     await p(f.family, f.bold);
-    files.push(join(fontCacheDir(), faceFileName(f)));
+    files.push(localFontFile(f)!);
   }
   return files;
 }

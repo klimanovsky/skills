@@ -27,10 +27,12 @@ contact and education 10), black text, Google-Docs-blue links (#1155CC), A4, ~0.
 4. Margins: for a PDF use `page.text_box_pt` (slightly larger than the real margins); for a
    DOCX use `page.margins_pt` directly. Keep the page size.
 5. Colors: copy hex values (`color`, `link_color`).
-6. Fonts: if they're Google Fonts, add them to `font_sources` (`google` family + `weight`); `install-fonts` and the builder fetch them.
-   For a font that isn't on Google Fonts, put its TTF/OTF files into the font cache
-   (`~/.cache/resume-tailor/fonts`, or `$RESUME_TAILOR_FONT_DIR`) named
-   `<FamilyWithoutSpaces>-Regular.ttf` / `-Bold.ttf`; the builder uses cached files first.
+6. Fonts: if they're Google Fonts, add them to `font_sources` (`google` family + `weight`); `install-fonts` and the builder fetch them
+   (this needs access to fonts.googleapis.com and fonts.gstatic.com).
+   The builder looks for files named `<FamilyWithoutSpaces>-Regular.ttf` / `-Bold.ttf` first in the
+   skill's `assets/fonts`, then in the font cache (`~/.cache/resume-tailor/fonts`, or
+   `$RESUME_TAILOR_FONT_DIR`), and only then downloads. For a font that isn't on Google Fonts, or when
+   there is no network, put its TTF/OTF files into the cache under those names.
    If they're commercial (Calibri, Helvetica Neue) and you don't have the files, pick
    the closest free metric-compatible font (Carlito for Calibri, Liberation Sans for
    Arial/Helvetica, Liberation Serif for Times) and tell the candidate the DOCX will show
