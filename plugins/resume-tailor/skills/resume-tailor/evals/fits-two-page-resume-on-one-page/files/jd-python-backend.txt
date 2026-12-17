@@ -1,0 +1,23 @@
+Senior Backend Engineer (Python) - Data Platform
+Acme Signals | Tel Aviv | Hybrid | Req #4471
+
+About the role
+Acme Signals helps retailers understand demand in real time. We're looking for a Senior Backend Engineer to own services in our data platform, from API design to production.
+
+What you'll do
+- Design and build high-throughput Python services and APIs
+- Own event pipelines end to end, including on-call
+- Improve performance, reliability and cost of our AWS infrastructure
+
+Requirements
+- 6+ years of backend development, at least 3 with Python
+- Experience with FastAPI or Django
+- Strong PostgreSQL skills
+- Event-driven architecture with Kafka
+- AWS, Docker, Kubernetes
+- Infrastructure as code (Terraform)
+
+Advantages
+- Go
+- GraphQL
+- Experience mentoring engineers

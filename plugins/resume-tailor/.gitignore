@@ -1,0 +1,10 @@
+# Never commit real resumes, job applications or outputs
+work/
+out/
+*-workspace/
+*.preview.png
+answers.md
+__pycache__/
+.pytest_cache/
+*.skill
+node_modules/

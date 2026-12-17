@@ -1,0 +1,122 @@
+{
+  "name": "Avery Sample",
+  "headline": "Senior Backend Engineer  |  Python  |  Data Platforms  |  Event Pipelines",
+  "contact": [
+    "050-000-0000",
+    {
+      "text": "avery.sample@example.com",
+      "url": "mailto:avery.sample@example.com"
+    },
+    {
+      "text": "LinkedIn",
+      "url": "https://www.linkedin.com/in/example"
+    },
+    {
+      "text": "GitHub",
+      "url": "https://github.com/example"
+    }
+  ],
+  "summary": [
+    "Backend engineer with 9 years of experience, the last four owning Python/FastAPI services and event pipelines on AWS: an ingestion service processing ~2M events/day into PostgreSQL, Redis caching that cut p95 latency by 40%, and a Terraform migration of 12 services to ECS. I own services from API design to production and on-call."
+  ],
+  "sections": [
+    {
+      "title": "Skills",
+      "type": "bullets",
+      "items": [
+        {
+          "label": "Languages",
+          "text": "Python, Java, SQL, C#, Go (side projects)"
+        },
+        {
+          "label": "Backend",
+          "text": "FastAPI, Django, Spring Boot, REST, microservices, RabbitMQ, SQS, Kafka (prototype)"
+        },
+        {
+          "label": "Cloud and DevOps",
+          "text": "AWS (ECS, SQS, S3, Lambda), Terraform, Docker, Kubernetes, Jenkins"
+        },
+        {
+          "label": "Databases",
+          "text": "PostgreSQL, Redis, MySQL, SQL Server"
+        },
+        {
+          "label": "Practices",
+          "text": "on-call, postmortems, code review, TDD, mentoring"
+        },
+        {
+          "label": "Certification",
+          "text": "AWS Certified Developer – Associate (2022)"
+        }
+      ]
+    },
+    {
+      "title": "Experience",
+      "type": "experience",
+      "roles": [
+        {
+          "title": "Senior Backend Engineer",
+          "company": "Northwind Analytics",
+          "dates": "2021–2025",
+          "stack": "Python, FastAPI, Redis, AWS",
+          "bullets": [
+            "Built the event ingestion service in Python/FastAPI that processes ~2M events/day from customer SDKs into PostgreSQL.",
+            "Cut p95 API latency by 40% with a Redis caching layer and rewrites of the three slowest queries.",
+            "Led the migration of 12 services from EC2 to ECS with Terraform, replacing manual deployments.",
+            "Introduced SQS-based retries and dead-letter queues so failed webhook events are recoverable.",
+            "Prototyped an internal GraphQL gateway for the analytics dashboard.",
+            "Took part in on-call, wrote postmortems for major incidents, and mentored 3 junior engineers."
+          ]
+        },
+        {
+          "title": "Backend Engineer",
+          "company": "Contoso Retail",
+          "dates": "2018–2021",
+          "stack": "Java, Spring Boot, RabbitMQ, Kubernetes",
+          "bullets": [
+            "Extracted inventory and pricing modules from the monolith into microservices over RabbitMQ.",
+            "Developed the order management service in Java/Spring Boot behind the store's checkout.",
+            "Built Jenkins pipelines and Docker images for the team's services; moved them to Kubernetes."
+          ]
+        },
+        {
+          "title": "Software Developer",
+          "company": "Fabrikam Labs",
+          "dates": "2016–2018",
+          "compact": true,
+          "detail": "C#/.NET reporting tools on SQL Server; prototyped event streaming with Kafka"
+        }
+      ]
+    },
+    {
+      "title": "Projects",
+      "type": "bullets",
+      "items": [
+        "async-retry-helper: open-source Python library for asyncio retries (~300 GitHub stars)."
+      ]
+    },
+    {
+      "title": "Education and Languages",
+      "type": "bullets",
+      "style": "small",
+      "items": [
+        "B.Sc. in Computer Science, Example Institute of Technology, 2016"
+      ],
+      "trailer": {
+        "label": "Languages",
+        "text": "Hebrew (native), English (full professional)"
+      }
+    }
+  ],
+  "meta": {
+    "company": "Acme Signals",
+    "keywords": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "AWS",
+      "Terraform",
+      "Kafka"
+    ]
+  }
+}

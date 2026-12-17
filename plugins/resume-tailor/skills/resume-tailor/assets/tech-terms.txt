@@ -1,0 +1,201 @@
+# Technology lexicon for keyword maps and provenance checks.
+# One concept per line; aliases separated by " | " (first is the canonical name).
+# Matching is case-insensitive and on word boundaries, except lines starting with "="
+# (terms that are also plain English words, like Go or REST): those match case-sensitively.
+# Lines starting with "~" are concepts/domains (event-driven, payments, mentoring): a
+# concept missing from the sources is a warning to review, not a hard failure, because
+# it can be a fair description of sourced work. Technologies are hard failures.
+# Extend freely.
+# --- languages
+Java
+Kotlin
+Scala
+=Go | Golang
+=Rust
+C++ | cpp
+C# | csharp
+.NET | dotnet
+Python
+=Ruby
+PHP
+JavaScript | JS
+TypeScript | TS
+=Node.js | Node | NodeJS
+=Swift
+Objective-C
+Elixir
+Erlang
+Haskell
+Clojure
+SQL
+Bash | shell scripting
+=R
+MATLAB
+Solidity
+# --- frameworks
+=Spring | Spring Boot | Spring Framework
+=Play Framework | Play
+Akka
+Micronaut
+Quarkus
+Django
+Flask
+FastAPI
+Rails | Ruby on Rails
+=Express | Express.js
+NestJS
+React | React.js | ReactJS
+Angular | AngularJS
+Vue | Vue.js
+Next.js
+Svelte
+Redux
+GraphQL
+gRPC
+=REST | RESTful
+OpenAPI | Swagger
+WebSockets | WebSocket
+Hibernate | JPA
+# --- data & messaging
+PostgreSQL | Postgres
+MySQL
+MariaDB
+=Oracle
+SQL Server | MSSQL
+MongoDB | Mongo
+Cassandra
+Couchbase
+DynamoDB
+Redis
+Memcached
+=Elasticsearch | Elastic | OpenSearch
+ClickHouse
+=Snowflake
+BigQuery
+Redshift
+Databricks
+=Spark | Apache Spark | PySpark
+Flink | Apache Flink
+Hadoop
+Airflow | Apache Airflow
+dbt
+Kafka | Apache Kafka
+RabbitMQ
+ActiveMQ
+SQS
+SNS
+Kinesis
+=Pulsar
+NATS
+Pub/Sub
+~ETL
+~data pipelines | data pipeline
+# --- cloud & infra
+AWS | Amazon Web Services
+GCP | Google Cloud
+Azure
+Kubernetes | K8s
+Docker
+=Helm
+Terraform
+Pulumi
+CloudFormation
+Ansible
+=Lambda | AWS Lambda
+EKS
+ECS
+GKE
+EC2
+S3
+Istio
+=Envoy
+Linux
+Nginx
+~serverless
+~microservices | microservice
+~event-driven
+~distributed systems
+# --- CI/CD & tooling
+CI/CD
+Jenkins
+GitHub Actions
+GitLab CI
+CircleCI
+Argo CD | ArgoCD
+Git
+Maven
+Gradle
+Bazel
+Dev Containers
+Jira
+# --- observability & reliability
+Prometheus
+Grafana
+Datadog
+New Relic
+Splunk
+ELK
+OpenTelemetry
+Jaeger
+=Sentry
+PagerDuty
+SRE
+~on-call
+~observability
+~monitoring
+~incident management
+# --- testing
+TDD
+JUnit
+pytest
+=Jest
+Cypress
+Playwright
+Selenium
+Gatling
+JMeter
+k6
+~load testing
+# --- security & domains
+OAuth | OAuth2
+OIDC
+SAML
+JWT
+PCI | PCI-DSS | PCI DSS
+SOC 2 | SOC2
+GDPR
+zero trust
+SASE
+~fintech
+~payments
+~e-commerce | ecommerce
+~cybersecurity
+# --- AI/ML
+=Machine Learning | ML
+Deep Learning
+LLM | LLMs | large language models
+RAG
+LangChain
+PyTorch
+TensorFlow
+scikit-learn
+MLOps
+Claude Code
+=Cursor
+GitHub Copilot | Copilot
+MCP | Model Context Protocol
+~AI agents | AI coding agents | agentic
+~prompt engineering
+vector database | vector databases
+# --- practices
+~=Agile
+~Scrum
+~=Kanban
+~system design
+~design patterns
+~DDD | domain-driven design
+~functional programming
+~OOP | object-oriented programming
+~code review
+~mentoring | mentored | mentorship
+~technical leadership | tech lead

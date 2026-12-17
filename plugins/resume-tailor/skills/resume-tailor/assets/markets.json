@@ -1,0 +1,44 @@
+{
+  "_comment": "Market conventions used by check-resume and described in references/markets.md. Add a market by copying an entry.",
+  "israel": {
+    "label": "Israel (hi-tech)",
+    "language": "English",
+    "page_limit": 1,
+    "paper": "A4",
+    "sections": ["Summary", "Skills", "Experience", "Education", "Languages"],
+    "military_service": "optional: include only if relevant (technological unit, leadership) and brief",
+    "photo": false,
+    "discouraged_pii": ["photo", "id_number", "date_of_birth", "age", "marital_status", "full_address", "nationality"],
+    "notes": "Recruiters skim in seconds; 1 page is the norm even for senior engineers. Phone in local format (05X-XXXXXXX) is fine. City is enough for location."
+  },
+  "us": {
+    "label": "United States",
+    "language": "English",
+    "page_limit": 1,
+    "paper": "LETTER",
+    "sections": ["Summary", "Skills", "Experience", "Education"],
+    "photo": false,
+    "discouraged_pii": ["photo", "id_number", "date_of_birth", "age", "marital_status", "full_address", "nationality", "gender"],
+    "notes": "1 page under ~10 years of experience, 2 pages acceptable for senior roles: pass --pages 2 if the user wants that."
+  },
+  "uk-eu": {
+    "label": "UK / EU",
+    "language": "English",
+    "page_limit": 2,
+    "paper": "A4",
+    "sections": ["Profile", "Skills", "Experience", "Education", "Languages"],
+    "photo": false,
+    "discouraged_pii": ["id_number", "date_of_birth", "age", "marital_status", "full_address"],
+    "notes": "Often called a CV; 2 pages is normal. Photos are customary in some countries (DE, AT, CH) but never needed for tech roles."
+  },
+  "generic": {
+    "label": "Generic",
+    "language": "English",
+    "page_limit": 1,
+    "paper": "A4",
+    "sections": ["Summary", "Skills", "Experience", "Education"],
+    "photo": false,
+    "discouraged_pii": ["photo", "id_number", "date_of_birth", "age", "marital_status", "full_address"],
+    "notes": ""
+  }
+}

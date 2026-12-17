@@ -1,0 +1,18 @@
+[
+  {"query": "here's my CV (attached) and the link to a backend role at Wix, can you adapt it so it passes their ATS? it's 2 pages now", "should_trigger": true},
+  {"query": "Tailor my resume to this JD please. Senior DevOps Engineer, requirements: Terraform, EKS, ArgoCD... resume.pdf attached", "should_trigger": true},
+  {"query": "I'm applying to a data engineer position at Monday.com tomorrow, can you make my resume match the job post better? pasting the post below", "should_trigger": true},
+  {"query": "how well does my resume match this job description? which keywords am I missing?", "should_trigger": true},
+  {"query": "rewrite the summary on my resume for a product manager role at a fintech startup, and keep it one page", "should_trigger": true},
+  {"query": "адаптируй моё резюме под эту вакансию, нужен pdf и docx", "should_trigger": true},
+  {"query": "I have my LinkedIn PDF and an old resume, help me make a resume for this QA automation job ad", "should_trigger": true},
+  {"query": "can you customize my CV for a UK fintech role? they want Kotlin and Kafka", "should_trigger": true},
+  {"query": "write a cover letter for this job at Check Point, my resume is attached", "should_trigger": false},
+  {"query": "convert my resume.docx to PDF and keep the formatting", "should_trigger": false},
+  {"query": "I'm hiring a backend engineer, write a job description for the role with requirements and nice-to-haves", "should_trigger": false},
+  {"query": "rank these 30 candidate resumes against our job description and give me a shortlist", "should_trigger": false},
+  {"query": "update my LinkedIn headline and About section to sound more senior", "should_trigger": false},
+  {"query": "give me interview prep questions for a senior Java role at Nvidia", "should_trigger": false},
+  {"query": "fix the table layout in this word doc, the columns are misaligned", "should_trigger": false},
+  {"query": "what salary should I ask for as a senior backend engineer in Tel Aviv?", "should_trigger": false}
+]

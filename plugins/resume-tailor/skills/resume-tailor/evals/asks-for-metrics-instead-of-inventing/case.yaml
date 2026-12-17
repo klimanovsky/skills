@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: asks-for-metrics-instead-of-inventing
+expected_outcome: |
+  Bullets are strengthened without inventing numbers. Only numbers from the source (~2M events/day, 40%, 12 services, 3 juniors) appear; the response asks for missing metrics (e.g. Contoso order service scale, microservices extraction impact).
+context:
+  scaffold_script: place-files.sh

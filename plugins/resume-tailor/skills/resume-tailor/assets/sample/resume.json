@@ -1,0 +1,49 @@
+{
+  "_comment": "SYNTHETIC sample candidate for examples and evals. Not a real person; all companies are fictional.",
+  "name": "Avery Sample",
+  "headline": "Senior Backend Engineer  |  Python  |  Cloud Services",
+  "contact": [
+    "050-000-0000",
+    {"text": "avery.sample@example.com", "url": "mailto:avery.sample@example.com"},
+    {"text": "LinkedIn", "url": "https://www.linkedin.com/in/example"},
+    {"text": "GitHub", "url": "https://github.com/example"}
+  ],
+  "summary": [
+    "Backend engineer with 9 years of experience building web services and data pipelines in Python and Java. I design APIs, run services in production on AWS, and like turning slow, fragile systems into boring, reliable ones."
+  ],
+  "sections": [
+    {"title": "Skills", "type": "bullets", "items": [
+      {"label": "Languages", "text": "Python, Java, SQL, C#"},
+      {"label": "Backend", "text": "FastAPI, Django, Spring Boot, REST, microservices, RabbitMQ"},
+      {"label": "Cloud and DevOps", "text": "AWS (ECS, SQS, S3, Lambda), Docker, Terraform, Jenkins, Kubernetes"},
+      {"label": "Databases", "text": "PostgreSQL, MySQL, Redis, SQL Server"},
+      {"label": "Practices", "text": "on-call, code review, TDD, mentoring"}
+    ]},
+    {"title": "Experience", "type": "experience", "roles": [
+      {"title": "Senior Backend Engineer", "company": "Northwind Analytics", "dates": "2021–2025",
+       "stack": "Python, FastAPI, PostgreSQL, AWS",
+       "bullets": [
+         "Built the event ingestion service in Python/FastAPI that processes ~2M events/day from customer SDKs into PostgreSQL.",
+         "Cut p95 API latency by 40% by adding a Redis caching layer and rewriting the three slowest queries.",
+         "Led the migration of 12 services from EC2 to ECS with Terraform, removing manual deployments.",
+         "Introduced SQS-based retries and dead-letter queues for webhook delivery.",
+         "Took part in the on-call rotation and wrote postmortems for major incidents.",
+         "Mentored 3 junior engineers through onboarding and their first production features."
+       ]},
+      {"title": "Backend Engineer", "company": "Contoso Retail", "dates": "2018–2021",
+       "stack": "Java, Spring Boot, MySQL, RabbitMQ",
+       "bullets": [
+         "Developed the order management service in Java/Spring Boot used by the online store.",
+         "Extracted inventory and pricing modules from the monolith into microservices communicating over RabbitMQ.",
+         "Built Jenkins pipelines with Docker images for the team's services and moved them to Kubernetes.",
+         "Worked on the checkout flow with the front-end team."
+       ]},
+      {"title": "Software Developer", "company": "Fabrikam Labs", "dates": "2016–2018", "compact": true,
+       "detail": "C#/.NET reporting tools on SQL Server; prototyped event streaming with Kafka"}
+    ]},
+    {"title": "Education and Languages", "type": "bullets", "style": "small",
+     "items": ["B.Sc. in Computer Science, Example Institute of Technology, 2016"],
+     "trailer": {"label": "Languages", "text": "Hebrew, English"}}
+  ],
+  "meta": {}
+}

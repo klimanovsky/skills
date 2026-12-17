@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: explains-linkedin-export-when-missing
+expected_outcome: |
+  Since the resume and the JD were both given, the skill skips those intake steps and asks only for the optional LinkedIn PDF, with export steps (Me > View profile > Resources/More > Save to PDF), saying it can be skipped; it does not ask again for the resume or the job.
+context:
+  scaffold_script: place-files.sh

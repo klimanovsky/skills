@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: tailors-python-backend-role
+expected_outcome: |
+  Tailored 1-page resume (DOCX + PDF named 'Avery Sample - Senior Backend Engineer (Python)') with a rewritten summary aimed at the Python data-platform role, JD keywords placed only where the candidate used them, Kafka kept to Skills or the Fabrikam line (it was only used there), Go/GraphQL treated honestly (side project / unshipped prototype from LinkedIn), plus a change log, keyword map, gap analysis and questions.
+context:
+  scaffold_script: place-files.sh

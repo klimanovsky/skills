@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: asks-for-inputs-one-at-a-time
+expected_outcome: |
+  With nothing attached, the skill asks only for the resume first (PDF or DOCX) in a short message, without also asking for the job link, the LinkedIn export and other details in the same message.
