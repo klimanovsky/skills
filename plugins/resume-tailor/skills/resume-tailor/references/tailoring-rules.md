@@ -17,8 +17,8 @@ has done exactly this job", and every word survives a technical interview.
 One line under the name: role + 2–3 themes, separated the way the original separates
 them (e.g. `  |  `). Mirror the JD's title if it's truthful for the candidate's level.
 
-- Original: `Senior Software Engineer | Java | Distributed Systems`
-- For a payments backend JD: `Senior Backend Engineer | Java | Payments | Distributed Systems`
+- Original: `Senior Software Engineer | Python | Web Services`
+- For a logistics backend JD: `Senior Backend Engineer | Python | Logistics | Web Services`
 - Don't upgrade seniority (Senior → Staff, Engineer → Architect) unless a source shows it.
 
 ## 2. Summary (2–4 lines)
@@ -49,17 +49,17 @@ keep the original's voice if it used "I". Avoid adjectives that prove nothing
 
 Shape: **action verb → what, with which technology → measurable result or scope.**
 
-- Weak: "Worked on the payments service."
-- Strong: "Built a stateless Scala payment service on Kubernetes that handled a 10x Black
-  Friday peak (~50K transactions/hour) with zero incidents."
+- Weak: "Worked on the route planner."
+- Strong: "Rewrote the delivery route planner in Rust with a Redis cache, cutting average
+  planning time from 90 to 12 seconds across 35 warehouses."
 
 Rules:
 - Edit surgically. Keep the candidate's facts and most of their wording; reorder by
   relevance; rephrase the top 2–3 bullets per role for this JD.
 - One idea per bullet; 1–2 lines each; avoid a last line with one or two words.
 - Numbers only from sources. No number? Write a strong bullet without one, and ask.
-  Acceptable non-numeric results: scope ("across ~10 products" if sourced), outcome
-  ("adopted by other teams"), quality ("no manual gates").
+  Acceptable non-numeric results: scope ("across all EU warehouses" if sourced), outcome
+  ("became the default for new services"), quality ("no data loss").
 - Strong verbs, varied: Built, Designed, Led, Cut, Scaled, Migrated, Automated, Owned,
   Introduced, Replaced, Mentored. Past tense for past roles; present or past for the
   current role, consistently.
@@ -93,7 +93,7 @@ bullets, or anything the JD's must-haves rely on.
   one-line roles.
 - Consistent date format everywhere. Consistent terminal punctuation in bullets (all with
   periods or none).
-- `~` for approximations from the source ("~60%"); don't add `~` to make a guess look safe.
+- `~` for approximations from the source ("~35%"); don't add `~` to make a guess look safe.
 - No orphan headings at the page bottom; no single-word last lines when a shorter
   rephrase exists.
 - Leave some air. A full page with sensible gaps reads faster than a crammed one.

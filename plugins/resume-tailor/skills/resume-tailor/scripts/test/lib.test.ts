@@ -35,12 +35,12 @@ test("lexicon is case-sensitive for English words (Go, REST)", () => {
 });
 
 test("metrics are unit-aware", () => {
-  const { metrics, years } = extractMetrics("Cut latency by 40% across 12 services in 2023; ~50K tx/hour; 10x peak");
-  for (const m of ["40%", "12", "50k", "10x"]) assert.ok(metrics.has(m), m);
+  const { metrics, years } = extractMetrics("Cut latency by 40% across 12 services in 2023; ~80K events/hour; 3x peak");
+  for (const m of ["40%", "12", "80k", "3x"]) assert.ok(metrics.has(m), m);
   assert.deepEqual([...years], ["2023"]);
   assert.equal(metricSupported("60%", new Set(), "onboarding took 60 days"), false);
-  assert.equal(metricSupported("50k", new Set(), "about 50,000 transactions"), true);
-  assert.equal(metricSupported("10x", new Set(), "grew 10 times"), true);
+  assert.equal(metricSupported("80k", new Set(), "about 80,000 events"), true);
+  assert.equal(metricSupported("3x", new Set(), "grew 3 times"), true);
 });
 
 test("JD scan strips hidden HTML and flags injection", () => {
