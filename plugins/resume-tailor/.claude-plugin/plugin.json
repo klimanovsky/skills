@@ -1,6 +1,6 @@
 {
   "name": "resume-tailor",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Tailor a resume to a job description: one-page ATS-friendly DOCX + PDF, change log, keyword map and gap analysis. Never invents experience or metrics.",
   "author": {
     "name": "Leonid Klimanovsky"

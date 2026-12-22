@@ -109,6 +109,13 @@ responsibilities, seniority and domain. Note the JD's exact spelling of each key
 the JD's spelling where it is truthful, and add the common alternate once if space allows
 (e.g. "Kubernetes (K8s)").
 
+`scan-jd` matches a fixed term list, mostly technologies, so it misses requirements written
+in plain words. Read the JD yourself and list its 5–8 most important **key phrases** too
+(e.g. "running production environments", "design, build, deploy and maintain"). Map each
+one: JD phrase → fact from the inventory → wording in the resume. Use the employer's wording
+only where a fact supports it; a phrase with no fact behind it goes to the gap analysis,
+never the resume. Include these phrases in the report's keyword map.
+
 ### 5. Tailor the content
 
 Detailed rules with examples: `references/tailoring-rules.md`. The essentials:
@@ -126,6 +133,12 @@ Detailed rules with examples: `references/tailoring-rules.md`. The essentials:
   care about. Distribute JD keywords across the **two most recent roles**, only where that
   role really used them, without repeating the same keyword without need. The role header's
   tech-stack tail (`| Java, Go, K8s`) may be adjusted to surface relevant, true stack items.
+- **Keep the bullet lists short.** Aim for 4–5 bullets in each of the two most recent roles,
+  6 at most. Work key phrases into existing bullets rather than adding a bullet per phrase.
+  When a new bullet is needed and the role is at its limit, drop or merge the one that
+  matters least for this JD, even if the page still has room. Balance keyword coverage with
+  readability: if a phrase makes a bullet clumsy or list-like, move it to Summary or Skills,
+  or leave it out. Say in the report which bullets were dropped and why.
 - **If a strong bullet needs a number you don't have, don't invent one and don't fake
   precision** ("significantly", "~X%"). Write it well without the number and add a question
   to the report. After the candidate answers, add the answer to `answers.md` and rebuild.
@@ -141,7 +154,7 @@ What may change, a little: spacing between lines and blocks, font sizes by at mo
 See `references/design-matching.md`:
 
 - If the resume looks like `assets/themes/classic-serif.json` (serif name and headings,
-  sans body; this theme was built from a real resume), use that theme.
+  sans body), use that theme.
 - Otherwise copy the theme and set fonts, sizes, colors, margins and page size from
   `inspect-resume`'s `styles` and `page` output, and add any new fonts to `font_sources`.
 - If the resume relies on things this builder can't reproduce and the candidate insists
